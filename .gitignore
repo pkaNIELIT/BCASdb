@@ -360,4 +360,5 @@ MigrationBackup/
 .ionide/
 
 # Fody - auto-generated XML schema
-FodyWeavers.xsd
+FodyWeavers.xsd/Database Backups/28-Dec-2026/BCAS_LocalHost_SchemaAndValue_28_Dec_2026/dbo.Candidate_Registration.Table.sql
+/Database Backups/28-Dec-2026/BCAS_LocalHost_SchemaAndValue_28_Dec_2026/dbo.NOMINATIONS_FOR_COURSES.Table.sql
